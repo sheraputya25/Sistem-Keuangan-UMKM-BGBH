@@ -22,9 +22,11 @@ GitHub: @sheraputya25
 GitHub: @finaherlinda
 3. Dissa Rania Putri
 GitHub: @dissarania
-4. Rifqi Alamsyah
+4. Adinda Rizkia Putri
+Github: @adindarzp16
+5. Rifqi Alamsyah
 GitHub: @rifqialamsyah910
-5. Zaskia Ananda Fahra
+6. Zaskia Ananda Fahra
 GitHub: @zaskiaanandafahra1010
-6. Nazwa Dwi Rahmawati
+7. Nazwa Dwi Rahmawati
 GitHub: @nazwa6
