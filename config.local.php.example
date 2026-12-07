@@ -1,0 +1,11 @@
+<?php
+return [
+    'host' => '127.0.0.1',
+    'port' => 3306,
+    'name' => 'bgbh_keuangan',
+    'user' => 'root',
+    'pass' => '',
+    'charset' => 'utf8mb4',
+    'create_database' => true,
+    'initial_admin_password' => '',
+];
